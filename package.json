@@ -1,0 +1,44 @@
+{
+  "name": "claude-pr-review",
+  "version": "1.0.0",
+  "description": "Claude-powered code review CLI — pre-commit hooks, local diff review, CI integration for any git repo",
+  "license": "MIT",
+  "bin": {
+    "claude-pr-review": "./bin/claude-pr-review.js"
+  },
+  "main": "./src/review.js",
+  "files": [
+    "bin/",
+    "src/",
+    "README.md"
+  ],
+  "keywords": [
+    "claude",
+    "code-review",
+    "cli",
+    "ai",
+    "anthropic",
+    "pr-review",
+    "git",
+    "developer-tools",
+    "pre-commit"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/icgriggs14/claude-pr-review"
+  },
+  "bugs": {
+    "url": "https://github.com/icgriggs14/claude-pr-review/issues"
+  },
+  "author": "icgriggs14",
+  "homepage": "https://github.com/icgriggs14/claude-pr-review#readme",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "commander": "^12.0.0",
+    "glob": "^10.3.0",
+    "simple-git": "^3.22.0"
+  }
+}

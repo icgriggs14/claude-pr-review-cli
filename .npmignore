@@ -1,0 +1,6 @@
+*.test.js
+*.spec.js
+.github/
+.env
+node_modules/
+coverage/
